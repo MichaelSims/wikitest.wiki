@@ -1,1 +1,1 @@
-Welcome to the wikitest wiki!
+This one is in a subdir
